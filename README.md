@@ -17,11 +17,11 @@ In this project, we aimed to go beyond traditional keyword-based fake news detec
 
 **Best Model:** The Neural Network (MLP) emerged as the top performer, achieving the highest overall accuracy of ~65.5% and an F1-Score of 0.55, successfully synthesizing semantic text vectors with our engineered metadata.
 
-Interpretability Our Feature Importance analysis confirmed that our engineered features were not just noise. Variables like caps_ratio and sentiment consistently ranked among the top 20 predictors alongside specific keywords, validating that fake news has a distinct "voice" characterized by emotional intensity and informality.
+**Interpretability** Our Feature Importance analysis confirmed that our engineered features were not just noise. Variables like caps_ratio and sentiment consistently ranked among the top 20 predictors alongside specific keywords, validating that fake news has a distinct "voice" characterized by emotional intensity and informality.
 
 **Future Work:** While we successfully established a robust baseline and demonstrated the value of linguistic features, future improvements could include:
 
-**Deep Learning:**Replacing TF-IDF with BERT or RoBERTa embeddings to capture contextual meaning better than simple word counts.
+**Deep Learning:** Replacing TF-IDF with BERT or RoBERTa embeddings to capture contextual meaning better than simple word counts.
 
 **Fact-Checking Integration:** Integrating external knowledge bases (e.g., Google Search API) to verify claims against known facts, rather than relying solely on writing style.
 
